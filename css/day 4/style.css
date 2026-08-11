@@ -1,0 +1,76 @@
+#perent {
+    background: rgb(199, 198, 198);
+    width: 200vh;
+    height:300vh;
+    color: rgb(77, 65, 65);
+    display: flex;
+    
+}
+#perent :hover {
+    background-color: rgb(236, 164, 128) ;
+    font-weight: 600;
+}
+#child1 {
+    background-color: rgb(228, 226, 225);
+    width: 400px;
+    height: 600px;
+    /* overflow: scroll; */
+    /* padding-top: 20px; */
+    border: 2px solid black;
+    border-radius: 15px;
+    /* overflow: scroll; */
+    margin: 10px;
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 20px;
+    
+}
+img { 
+    height: 250px;
+    width: 280px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    
+}
+
+img:hover{
+    
+    
+ transform: translateY(-10px); /* Move upward */
+        box-shadow: 0 12px 24px rgba(0,0,0,0.2); 
+}
+#img2 {
+    width: 220px;
+
+}
+#child2 {
+     background-color: rgb(228, 226, 225);
+    width: 400px;
+    height: 600px;
+    /* overflow: scroll; */
+    /* padding-top: 20px; */
+    border: 2px solid black;
+    border-radius: 15px;
+    /* overflow: scroll; */
+    margin: 10px;
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 20px;
+
+}
+
+#child3 {
+     background-color: rgb(228, 226, 225);
+    width: 400px;
+    height: 600px;
+    /* overflow: scroll; */
+    /* padding-top: 20px; */
+    border: 2px solid black;
+    border-radius: 15px;
+    /* overflow: scroll; */
+    margin: 10px;
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 20px;
+
+}

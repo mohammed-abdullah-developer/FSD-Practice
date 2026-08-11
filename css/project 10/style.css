@@ -1,0 +1,86 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  color: white;
+}
+
+#number {
+  display: flex;
+}
+#top-line {
+  height: 30px;
+  width: 100vw;
+  background-color: #1e3a8a;
+  align-items: center;
+  display: flex;
+}
+#nevbar-detils {
+  height: 100px;
+  width: 100vw;
+  background-color: white;
+}
+#logo {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+}
+#inner-nev-bar {
+  height: 100px;
+  width: 70vw;
+  display: flex;
+  margin: 0 auto;
+  background-color: white;
+  align-items: center;
+  justify-content: space-between;
+}
+#section {
+  width: 100vw;
+  height: 100vh;
+  background-color: #1e3a8a;
+}
+#section#nevbar,
+ul,
+li:hover {
+  color: #1e3a8a;
+}
+#nevbar,
+ul {
+  margin: 40px;
+  gap: 20px;
+}
+#nevbar,
+ul,
+li {
+  font-weight: 700;
+  display: inline;
+  color: black;
+  justify-content: space-between;
+}
+#image-txt {
+  color: #1e3a8a;
+}
+#light-button {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(221, 218, 215);
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+}
+#light-button:hover {
+  background-color: bisque;
+}
+#image-logo > img {
+  height: 10px;
+}
+/* #nevbar-detils>inner-nev-bar>logo>image-logo>text-logo{  */
+#text-logo {
+}
+
+#image-logo > img,
+image-logo {
+  height: 50px;
+}

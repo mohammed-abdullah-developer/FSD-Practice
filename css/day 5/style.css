@@ -1,0 +1,127 @@
+/* /* body{
+    background-color: rgb(235, 230, 223);
+    padding: 20px;
+    border: 10 px black solid;
+    margin: 10px;
+    color: red;
+}
+#box{
+    background-color: pink;
+    height: 150px;
+    width: 300px;
+    border: solid 1px rgb(148, 148, 26);
+    border-radius: 20px;
+}
+img {
+    height: 100px;
+    width: 150px;
+    padding-left:9cqmax;
+    padding-top: 30px;
+}
+.inline {
+display: block;
+width: 300px;         
+height: 200px;        
+margin: 20px;         
+padding: 15px; 
+}
+
+.block {
+display: inline;
+width: 300px;         
+height: 200px;        
+margin: 20px;         
+padding: 15px; 
+}
+#perent1 :hover{
+     transform: translateY(-10px); /* Move upward */
+        /* box-shadow: 0 12px 24px rgba(0,0,0,0.2); */
+
+/* }
+#perent1{
+    display: flex; */
+/* } */
+/* #spantodiv{ 
+        transform: translate(0.3s) ease box-shadow 0.3s;
+
+    display: block;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: palevioletred; 
+}
+
+#spantodiv1{ 
+    display: block;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(184, 71, 109);
+   
+    
+}
+#spantodiv2{ 
+    display:block;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(168, 33, 78);}
+    */
+/* #spantodiv3{ 
+    display: block;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(87, 13, 38);   
+}
+
+div1 {
+display: inline;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(87, 13, 38);
+} */
+
+/* #divtospan {
+    display: blcok;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(68, 56, 236);
+} */
+/* #divtospan1 {
+    display: blcok;
+    height: 300px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: rgb(41, 30, 190);
+} */ 
+ button {
+    line-height: 25px;
+    text-align: center;
+    width: 100px;
+    height: 80px;
+    margin: 30px;
+    padding: 20px;
+    /* border: 2px solid black; */
+ }
+
+ #img-cs {
+
+display: inline-block;
+width: 300px;
+height: 400px;
+margin: 15px;
+padding: 20px;
+background-color: rgb(206, 119, 180);
+
+vertical-align: top;
+border-radius: 20px;
+
+
+ }
+ /* #img-cs :hover {
+    box-shadow: 11 12px 15px rgba(0,0,0,0.1);
+    background-color: blueviolet;
+ } */

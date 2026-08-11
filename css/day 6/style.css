@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+    background-color: rgba(255, 235, 205, 0.644);
+}
+.hs:hover {
+    background-color: blue;
+    color: white;
+    opacity: 1;
+    transition: opacity 0.3s;
+    box-shadow: 0 8px 16px rgba(67, 6, 235, 0.5);
+}
+.hs {
+    box-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.1),
+        0 8px 16px rgba(0, 0, 0, 0.2)
+}
+#span {
+
+    display: block;
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    margin-top: 200px;
+    box-shadow: 0px 0px 10px rgb(0, 0, 0);
+    padding: 11px;
+    margin-left: 40%;
+
+
+}
+#but1 {
+    visibility: hidden;
+}
+#but2 {
+    /* opacity: 0.9; */
+    width: 30px;
+    height: 40px;
+    box-shadow:  0 2px 5px rgba(0,0,0,0.2);
+}
+#but2:hover {
+box-shadow:  0 8px 20px rgba(0,0,0,0.8);
+}
+#but3 {
+display: none;
+}
+#section1 {
+    font-size: 16px;
+    background-color: darkblue;
+    width: 100vw;
+    height: 100vh;
+}
+#section2 {
+    background-color: rgba(84, 15, 212, 0.5);
+    width: 100vw;
+    height: 100vh;
+}
+#section3 {
+    background-color: rgb(49, 0, 139);
+    width: 100vw;
+    height: 100vh;
+}
+#d {
+    margin: 20%;
+    border: 1rem solid rgba(0, 0, 0, 0.555);
+    /* padding: 2%; */
+    height: 20rem;
+    width: 20em;
+    background-image: url("https://th.bing.com/th?id=ORMS.9d685177a2cb083ba5920bfbbe7216b4&pid=Wdp&w=686&h=368&qlt=90&c=1&rs=1");
+    background-size: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    box-shadow: 2px -2px 10px rgb(255, 255, 255);
+
+}
+#box1 {
+
+    height: 500px;
+    width: 500px;
+    background-color: rgba(0, 0, 255, 0.5);
+    
+}
+#box2 {
+    height: 440px;
+    width: 440px;
+    background-color: rgba(255, 238, 0, 0.068);
+}
+#box3 {
+    height: 365px;
+    width: 365px;
+    background-color: rgba(68, 0, 255, 0.412);
+
+}

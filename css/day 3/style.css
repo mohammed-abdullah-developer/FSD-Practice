@@ -1,0 +1,47 @@
+*{
+    margin: 0%;
+    padding: 0;
+    line-height: 2;
+    background-color: rgb(253, 240, 220);
+    /* box-sizing: border-box red; */
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline bisque;
+    color: rgb(255, 251, 219);
+    background-color: blue;
+    text-transform: capitalize;
+}
+
+#hero-section {
+    height: 50vh;
+    background-color: brown;
+}
+/* button{
+    background-color: chocolate;
+    color: crimson;
+} */
+
+.btn-primary {
+    border-radius: 15px rgb(4, 0, 255);
+}
+
+div p {
+    background-color: blueviolet;
+}
+div p span {
+    background-color: cyan;
+}
+
+nav > a {
+    text-decoration: none;
+}
+a + p {
+    margin: 20px;
+    color: rgb(255, 0, 221);
+}
+
+input [type="text"] {
+    border: 10px solid blue;
+}
